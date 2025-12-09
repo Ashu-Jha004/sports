@@ -34,7 +34,7 @@
     "framer-motion": "^12.23.24",
     "heroicons": "^2.2.0",
     "lucide-react": "^0.544.0",
-    "next": "15.5.4",
+    "next": "15.5.7",
     "ngrok": "^5.0.0-beta.2",
     "react": "19.1.0",
     "react-apexcharts": "^1.8.0",
